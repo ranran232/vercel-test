@@ -1,0 +1,8 @@
+const express= require('express');
+const app= express();
+
+app.get("/", (req, res) => res.send("Express on Vercel")); 
+
+app.listen(5000, console.log('running on local'));
+
+module.exports = app;
